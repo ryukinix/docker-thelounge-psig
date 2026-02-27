@@ -1,7 +1,7 @@
 # Description
 
-Make psig compatible with default thelounge.chat logs format, by
-reformatting logs and using rbot format of psig.
+Make pisg compatible with default thelounge.chat logs format, by
+reformatting logs and using rbot format of pisg.
 
 # How to run
 
@@ -10,7 +10,7 @@ reformatting logs and using rbot format of psig.
 If you have a file like bolhadev.log, the default value of the log is LOG_FNAME=bolhadev:
 
 ```
-make psig
+make pisg
 ```
 
 This will produces a `stats.html` in the current folder.
