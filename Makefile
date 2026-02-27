@@ -1,6 +1,8 @@
 # without extension! bolhadev -> bolhadev.log
 LOG_FNAME ?= bolhadev
 
+all: psig
+
 preprocess:
 	python3 preprocess.py $(LOG_FNAME).log
 
