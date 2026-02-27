@@ -14,3 +14,7 @@ make psig
 ```
 
 This will produces a `stats.html` in the current folder.
+
+# Docker base image
+
+I'm using the image produced by this Dockerfile: https://github.com/JohnPeel/docker-pisg/blob/master/Dockerfile
