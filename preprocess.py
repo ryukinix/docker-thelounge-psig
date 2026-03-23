@@ -36,6 +36,7 @@ def convert_irc_log(input_file, output_file):
                     formatted_line = f"[{new_ts}] @ {action.capitalize()}: {user}: {reason}\n"
                 else:
                     # Standard message: [ts] <user> message
+                    prefix = prefix.replace("<@", "<")
                     formatted_line = f"[{new_ts}] {prefix} {content}\n"
 
                 outfile.write(formatted_line)
